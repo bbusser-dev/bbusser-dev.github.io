@@ -3,7 +3,7 @@ title: "Publications"
 toc: false
 ---
 
-The publication list below is synchronized automatically from **OpenAlex** using my ORCID identifier. The site checks for updates every week, so newly indexed papers and citation counts can appear without manual editing.
+The publication list below is synchronized automatically from **OpenAlex** using my ORCID identifier. The site checks for updates every week, so newly indexed papers and citation counts can appear without manual editing. Conference abstracts are listed separately from articles, reviews, and other academic publications.
 
 [Google Scholar](https://scholar.google.com/citations?user=e_RbDdUAAAAJ&hl=fr){.btn .btn-primary}
 [ORCID](https://orcid.org/0000-0002-9425-1577){.btn .btn-outline-primary}
