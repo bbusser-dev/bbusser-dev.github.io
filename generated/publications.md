@@ -31,7 +31,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1021/jacs.5c15335">Potent Biological Activity by a Synthetic Cu(I) Cationophore Redistributing Intracellular Copper Pools</a></div>
 <div class="publication-authors">Nathan Renier, Gianluca Weyckmans Mele, Pierre Lelièvre, Mélanie Boeckstaens, Roy Lavendomme, Akin Aydogan, Yannick Dussein, Peggy Charbonnier, Laurence Puillet-Anselme, Benoît Chovelon, Hiram A. Castillo-Michel, et al.</div>
-<div class="publication-meta"><em>Journal of the American Chemical Society</em> · Article · 8 citations · Open access · <a href="https://doi.org/10.1021/jacs.5c15335">DOI</a></div>
+<div class="publication-meta"><em>Journal of the American Chemical Society</em> · Article · 9 citations · Open access · <a href="https://doi.org/10.1021/jacs.5c15335">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -161,13 +161,13 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.3390/cancers12123594">The Multifaceted Roles of Copper in Cancer: A Trace Metal Element with Dysregulated Metabolism, but Also a Target or a Bullet for Therapy</a></div>
 <div class="publication-authors">Pierre Lelièvre, Lucie Sancey, Jean‐Luc Coll, Aurélien Deniaud, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Cancers</em> · Review · 315 citations · Open access · <a href="https://doi.org/10.3390/cancers12123594">DOI</a></div>
+<div class="publication-meta"><em>Cancers</em> · Review · 316 citations · Open access · <a href="https://doi.org/10.3390/cancers12123594">DOI</a></div>
 </div>
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.3390/cancers12123524">Iron Dysregulation in Human Cancer: Altered Metabolism, Biomarkers for Diagnosis, Prognosis, Monitoring and Rationale for Therapy</a></div>
 <div class="publication-authors">Pierre Lelièvre, Lucie Sancey, Jean‐Luc Coll, Aurélien Deniaud, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Cancers</em> · Review · 79 citations · Open access · <a href="https://doi.org/10.3390/cancers12123524">DOI</a></div>
+<div class="publication-meta"><em>Cancers</em> · Review · 80 citations · Open access · <a href="https://doi.org/10.3390/cancers12123524">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -191,7 +191,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1021/acs.bioconjchem.0c00175">Water-Soluble Aza-BODIPYs: Biocompatible Organic Dyes for High Contrast In Vivo NIR-II Imaging</a></div>
 <div class="publication-authors">Amélie Godard, Ghadir Kalot, Jacques Pliquett, <strong>Benoît Busser</strong>, Xavier Le Guével, K. David Wegner, Ute Resch‐Genger, Yoann Rousselin, Jean‐Luc Coll, Franck Denat, Ewen Bodio, et al.</div>
-<div class="publication-meta"><em>Bioconjugate Chemistry</em> · Article · 98 citations · <a href="https://doi.org/10.1021/acs.bioconjchem.0c00175">DOI</a></div>
+<div class="publication-meta"><em>Bioconjugate Chemistry</em> · Article · 99 citations · <a href="https://doi.org/10.1021/acs.bioconjchem.0c00175">DOI</a></div>
 </div>
 
 <div class="publication-item">

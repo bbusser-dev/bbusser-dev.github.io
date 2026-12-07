@@ -120,7 +120,7 @@
       "Aurélien Deniaud",
       "Hennie Valkenier"
     ],
-    "cited_by_count": 8,
+    "cited_by_count": 9,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/jacs.5c15335",
     "id": "https://openalex.org/W7116896679",
@@ -876,7 +876,7 @@
       "Aurélien Deniaud",
       "Benoît Busser"
     ],
-    "cited_by_count": 315,
+    "cited_by_count": 316,
     "display_on_site": true,
     "doi": "https://doi.org/10.3390/cancers12123594",
     "id": "https://openalex.org/W3093033192",
@@ -896,7 +896,7 @@
       "Aurélien Deniaud",
       "Benoît Busser"
     ],
-    "cited_by_count": 79,
+    "cited_by_count": 80,
     "display_on_site": true,
     "doi": "https://doi.org/10.3390/cancers12123524",
     "id": "https://openalex.org/W3093805104",
@@ -1027,7 +1027,7 @@
       "Christine Goze",
       "Lucie Sancey"
     ],
-    "cited_by_count": 98,
+    "cited_by_count": 99,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/acs.bioconjchem.0c00175",
     "id": "https://openalex.org/W3013421612",
@@ -1906,6 +1906,30 @@
   },
   {
     "authors": [
+      "Aymeric Audfray",
+      "M. Beljoudi",
+      "Amandine Hurbin",
+      "Annabelle Varrot",
+      "Adrien Breiman",
+      "Benoît Busser",
+      "Jacques Le Pendu",
+      "Jean‐Luc Coll",
+      "Anne Imberty"
+    ],
+    "cited_by_count": 0,
+    "display_on_site": false,
+    "doi": "https://doi.org/10.2210/pdb4up4/pdb",
+    "id": "https://openalex.org/W2977412280",
+    "is_open_access": true,
+    "is_retracted": false,
+    "publication_date": "2015-01-28",
+    "publication_year": 2015,
+    "source": "Worldwide Protein Data Bank",
+    "title": "Structure of the recombinant lectin PVL from Psathyrella velutina in complex with GlcNAcb-D-1,3Galactoside",
+    "type": "dataset"
+  },
+  {
+    "authors": [
       "Julie Charles",
       "Jean‐Claude Béani",
       "Isabelle Templier",
@@ -2059,30 +2083,6 @@
     "source": "HAL",
     "title": "A new method for multi-elemental imaging and quantifications of biological tissues: laser spectrometry",
     "type": "conference-paper"
-  },
-  {
-    "authors": [
-      "Aymeric Audfray",
-      "M. Beljoudi",
-      "Amandine Hurbin",
-      "Annabelle Varrot",
-      "Adrien Breiman",
-      "Benoît Busser",
-      "Jacques Le Pendu",
-      "Jean‐Luc Coll",
-      "Anne Imberty"
-    ],
-    "cited_by_count": 0,
-    "display_on_site": false,
-    "doi": "https://doi.org/10.2210/pdb4up4/pdb",
-    "id": "https://openalex.org/W2977412280",
-    "is_open_access": true,
-    "is_retracted": false,
-    "publication_date": "2014-06-12",
-    "publication_year": 2014,
-    "source": "Worldwide Protein Data Bank",
-    "title": "Structure of the recombinant lectin PVL from Psathyrella velutina in complex with GlcNAcb-D-1,3Galactoside",
-    "type": "dataset"
   },
   {
     "authors": [
