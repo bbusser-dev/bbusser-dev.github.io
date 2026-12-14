@@ -120,7 +120,7 @@
       "Aurélien Deniaud",
       "Hennie Valkenier"
     ],
-    "cited_by_count": 9,
+    "cited_by_count": 10,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/jacs.5c15335",
     "id": "https://openalex.org/W7116896679",
@@ -216,41 +216,6 @@
   },
   {
     "authors": [
-      "Nathan Renier",
-      "Gianluca Weyckmans Mele",
-      "Pierre Lelièvre",
-      "Mélanie Boeckstaens",
-      "Roy Lavendomme",
-      "Akin Aydogan",
-      "Yannick Dussein",
-      "Peggy Charbonnier",
-      "Laurens Puillet Anselme",
-      "Benoît Chovelon",
-      "Hiram A. Castillo-Michel",
-      "Nikolay A. Tumanov",
-      "Johan Wouters",
-      "Lucie Sancey",
-      "Benoît Busser",
-      "Anna Maria Marini",
-      "Giulia Veronesi",
-      "Ivan Jabin",
-      "Aurélien Deniaud",
-      "Hennie Valkenier"
-    ],
-    "cited_by_count": 0,
-    "display_on_site": false,
-    "doi": "https://doi.org/10.26434/chemrxiv-2025-2z3pd-v2",
-    "id": "https://openalex.org/W4412121504",
-    "is_open_access": true,
-    "is_retracted": false,
-    "publication_date": "2025-07-09",
-    "publication_year": 2025,
-    "source": "ChemRxiv",
-    "title": "Copper transport across cell membranes by calix[4]arene-based cationophores leading to potent biological activity",
-    "type": "preprint"
-  },
-  {
-    "authors": [
       "Lucie Sancey",
       "Vincent Motto‐Ros",
       "Benoît Busser"
@@ -319,41 +284,6 @@
   },
   {
     "authors": [
-      "Nathan Renier",
-      "Gianluca Weyckmans Mele",
-      "Pierre Lelièvre",
-      "Mélanie Boeckstaens",
-      "Roy Lavendomme",
-      "Akin Aydogan",
-      "Yannick Dussein",
-      "Peggy Charbonnier",
-      "Laurens Puillet Anselme",
-      "Benoît Chovelon",
-      "Hiram A. Castillo-Michel",
-      "Nikolay A. Tumanov",
-      "Johan Wouters",
-      "Lucie Sancey",
-      "Benoît Busser",
-      "Anna Maria Marini",
-      "Giulia Veronesi",
-      "Ivan Jabin",
-      "Aurélien Deniaud",
-      "Hennie Valkenier"
-    ],
-    "cited_by_count": 0,
-    "display_on_site": false,
-    "doi": "https://doi.org/10.26434/chemrxiv-2025-2z3pd",
-    "id": "https://openalex.org/W4408202898",
-    "is_open_access": true,
-    "is_retracted": false,
-    "publication_date": "2025-03-06",
-    "publication_year": 2025,
-    "source": "ChemRxiv",
-    "title": "Copper transport across cell membranes by calix[4]arene-based cationophores leading to potent biological activity",
-    "type": "preprint"
-  },
-  {
-    "authors": [
       "Julie Schock Vaiani",
       "Mans Broekgaarden",
       "Jean‐Luc Coll",
@@ -396,7 +326,7 @@
       "Jean‐Luc Coll",
       "Mans Broekgaarden"
     ],
-    "cited_by_count": 36,
+    "cited_by_count": 38,
     "display_on_site": true,
     "doi": "https://doi.org/10.1002/adma.202404605",
     "id": "https://openalex.org/W4403895071",
@@ -445,7 +375,7 @@
       "Vincent Motto‐Ros",
       "Ludovic Duponchel"
     ],
-    "cited_by_count": 32,
+    "cited_by_count": 35,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/acs.analchem.4c00237",
     "id": "https://openalex.org/W4393982383",
@@ -500,7 +430,7 @@
       "Benoît Busser",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 12,
+    "cited_by_count": 14,
     "display_on_site": true,
     "doi": "https://doi.org/10.1002/smsc.202300307",
     "id": "https://openalex.org/W4392344194",
@@ -639,7 +569,7 @@
       "Ludovic Duponchel",
       "Benoît Busser"
     ],
-    "cited_by_count": 127,
+    "cited_by_count": 131,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/acs.analchem.2c04910",
     "id": "https://openalex.org/W4313907584",
@@ -801,7 +731,7 @@
       "Vincent Motto‐Ros",
       "Lucie Sancey"
     ],
-    "cited_by_count": 21,
+    "cited_by_count": 24,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.jneumeth.2022.109676",
     "id": "https://openalex.org/W4285602622",
@@ -876,7 +806,7 @@
       "Aurélien Deniaud",
       "Benoît Busser"
     ],
-    "cited_by_count": 316,
+    "cited_by_count": 301,
     "display_on_site": true,
     "doi": "https://doi.org/10.3390/cancers12123594",
     "id": "https://openalex.org/W3093033192",
@@ -896,7 +826,7 @@
       "Aurélien Deniaud",
       "Benoît Busser"
     ],
-    "cited_by_count": 80,
+    "cited_by_count": 76,
     "display_on_site": true,
     "doi": "https://doi.org/10.3390/cancers12123524",
     "id": "https://openalex.org/W3093805104",
@@ -947,7 +877,7 @@
       "Lucie Sancey",
       "Hélène Elleaume"
     ],
-    "cited_by_count": 78,
+    "cited_by_count": 80,
     "display_on_site": true,
     "doi": "https://doi.org/10.1002/advs.202001675",
     "id": "https://openalex.org/W3083377677",
@@ -976,7 +906,7 @@
       "Christine Goze",
       "Lucie Sancey"
     ],
-    "cited_by_count": 57,
+    "cited_by_count": 58,
     "display_on_site": true,
     "doi": "https://doi.org/10.3390/cells9091953",
     "id": "https://openalex.org/W3081193588",
@@ -999,7 +929,7 @@
       "Frédéric Pelascini",
       "Benoît Busser"
     ],
-    "cited_by_count": 6,
+    "cited_by_count": 7,
     "display_on_site": true,
     "doi": "https://doi.org/10.1051/photon/202010334",
     "id": "https://openalex.org/W3048130401",
@@ -1027,7 +957,7 @@
       "Christine Goze",
       "Lucie Sancey"
     ],
-    "cited_by_count": 99,
+    "cited_by_count": 100,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/acs.bioconjchem.0c00175",
     "id": "https://openalex.org/W3013421612",
@@ -1050,7 +980,7 @@
       "Benoît Busser",
       "Frédéric Pelascini"
     ],
-    "cited_by_count": 31,
+    "cited_by_count": 34,
     "display_on_site": true,
     "doi": null,
     "id": "https://openalex.org/W4285035338",
@@ -1078,9 +1008,9 @@
       "Jean‐Luc Coll",
       "Muriel Amblard",
       "Amandine Hurbin",
-      "May  Catherine Morris"
+      "May C. Morris"
     ],
-    "cited_by_count": 26,
+    "cited_by_count": 28,
     "display_on_site": true,
     "doi": "https://doi.org/10.7150/thno.40971",
     "id": "https://openalex.org/W3004228099",
@@ -1246,7 +1176,7 @@
       "Benoît Busser",
       "Amandine Hurbin"
     ],
-    "cited_by_count": 16,
+    "cited_by_count": 17,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.bcp.2018.12.004",
     "id": "https://openalex.org/W2905228592",
@@ -1268,7 +1198,7 @@
       "Vincent Motto‐Ros",
       "Benoît Busser"
     ],
-    "cited_by_count": 170,
+    "cited_by_count": 171,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.sab.2018.11.006",
     "id": "https://openalex.org/W2900927048",
@@ -1396,7 +1326,7 @@
       "Amandine Hurbin",
       "Sylvie Gazzéri"
     ],
-    "cited_by_count": 34,
+    "cited_by_count": 35,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.canlet.2018.01.080",
     "id": "https://openalex.org/W2790038102",
@@ -1446,7 +1376,7 @@
       "Lucie Sancey",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 191,
+    "cited_by_count": 190,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.ccr.2017.12.006",
     "id": "https://openalex.org/W2780806931",
@@ -1473,7 +1403,7 @@
       "Vincent Motto‐Ros",
       "Lucie Sancey"
     ],
-    "cited_by_count": 48,
+    "cited_by_count": 51,
     "display_on_site": true,
     "doi": "https://doi.org/10.1038/modpathol.2017.152",
     "id": "https://openalex.org/W2769442935",
@@ -1578,7 +1508,7 @@
       "Lucie Sancey",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 80,
+    "cited_by_count": 81,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.sab.2017.04.013",
     "id": "https://openalex.org/W2609647852",
@@ -1605,7 +1535,7 @@
       "Pierre L. Hainaut",
       "Julie Charles"
     ],
-    "cited_by_count": 58,
+    "cited_by_count": 53,
     "display_on_site": true,
     "doi": "https://doi.org/10.1155/2017/5986129",
     "id": "https://openalex.org/W2604331415",
@@ -1688,7 +1618,7 @@
       "Mehmet Öztürk",
       "Amandine Hurbin"
     ],
-    "cited_by_count": 37,
+    "cited_by_count": 36,
     "display_on_site": false,
     "doi": "https://doi.org/10.2147/ott.s117743",
     "id": "https://openalex.org/W2552327471",
@@ -1750,7 +1680,7 @@
       "Lucie Sancey",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 134,
+    "cited_by_count": 136,
     "display_on_site": true,
     "doi": "https://doi.org/10.1038/srep29936",
     "id": "https://openalex.org/W2486101480",
@@ -2005,7 +1935,7 @@
       "Giacomo Fiandrino",
       "Benoît Busser"
     ],
-    "cited_by_count": 43,
+    "cited_by_count": 41,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.jaad.2014.03.038",
     "id": "https://openalex.org/W2152044539",
@@ -2026,7 +1956,7 @@
       "Caroline Robert",
       "Benoît Busser"
     ],
-    "cited_by_count": 45,
+    "cited_by_count": 26,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.annder.2014.06.021",
     "id": "https://openalex.org/W2024067967",
@@ -2116,7 +2046,7 @@
       "Jean‐Luc Coll",
       "Amandine Hurbin"
     ],
-    "cited_by_count": 66,
+    "cited_by_count": 67,
     "display_on_site": true,
     "doi": "https://doi.org/10.1002/ijc.28594",
     "id": "https://openalex.org/W1543661498",
@@ -2234,7 +2164,7 @@
       "Agnès Leroux",
       "Jean‐Louis Merlin"
     ],
-    "cited_by_count": 41,
+    "cited_by_count": 40,
     "display_on_site": true,
     "doi": "https://doi.org/10.1007/s00428-013-1380-x",
     "id": "https://openalex.org/W2080376125",
@@ -2274,7 +2204,7 @@
       "Jean‐Luc Coll",
       "Amandine Hurbin"
     ],
-    "cited_by_count": 293,
+    "cited_by_count": 291,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.bbcan.2011.05.003",
     "id": "https://openalex.org/W2027678100",
@@ -2301,7 +2231,7 @@
       "Jean‐Luc Coll",
       "Elisabeth M. Brambilla"
     ],
-    "cited_by_count": 59,
+    "cited_by_count": 60,
     "display_on_site": true,
     "doi": "https://doi.org/10.1002/path.2897",
     "id": "https://openalex.org/W2015849106",
@@ -2391,7 +2321,7 @@
     "is_retracted": false,
     "publication_date": "2009-11-25",
     "publication_year": 2009,
-    "source": "OpenGrey (Institut de l'Information Scientifique et Technique)",
+    "source": "HAL",
     "title": "IDENTIFICATION ET CARACTÉRISATION D'UN NOUVEAU MÉCANISME DE RÉSISTANCE AU GEFITINIB DANS LE CANCER DU POUMON NON-À PETITES CELLULES : ROLE DE L'AMPHIRÉGULINE",
     "type": "dissertation"
   },
@@ -2428,7 +2358,7 @@
       "Jean‐Luc Coll",
       "Amandine Hurbin"
     ],
-    "cited_by_count": 74,
+    "cited_by_count": 75,
     "display_on_site": true,
     "doi": "https://doi.org/10.1038/mt.2009.226",
     "id": "https://openalex.org/W2006881103",
@@ -2446,7 +2376,7 @@
       "Jean‐Luc Coll",
       "Amandine Hurbin"
     ],
-    "cited_by_count": 20,
+    "cited_by_count": 21,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.patbio.2008.10.002",
     "id": "https://openalex.org/W1964877976",
