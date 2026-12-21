@@ -326,7 +326,7 @@
       "Jean‐Luc Coll",
       "Mans Broekgaarden"
     ],
-    "cited_by_count": 38,
+    "cited_by_count": 39,
     "display_on_site": true,
     "doi": "https://doi.org/10.1002/adma.202404605",
     "id": "https://openalex.org/W4403895071",
@@ -424,7 +424,7 @@
       "Jean‐Luc Coll",
       "Michel Péoc’h",
       "Virginie Scolan",
-      "F. Paysant",
+      "François Paysant",
       "Vincent Bonneterre",
       "Christophe Dujardin",
       "Benoît Busser",
@@ -451,7 +451,7 @@
       "Cindy Racoeur",
       "Ewen Bodio",
       "Benoît Busser",
-      "K. David Wegner",
+      "Karl David Wegner",
       "Lucie Sancey",
       "Catherine Paul",
       "Christine Goze"
@@ -520,7 +520,7 @@
       "Malorie Privat",
       "Mohamed Bendellaa",
       "Benoît Busser",
-      "K. David Wegner",
+      "Karl David Wegner",
       "Franck Denat",
       "Xavier Le Guével",
       "Jean‐Luc Coll",
@@ -529,7 +529,7 @@
       "Christine Goze",
       "Lucie Sancey"
     ],
-    "cited_by_count": 34,
+    "cited_by_count": 35,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/acs.jmedchem.3c00100",
     "id": "https://openalex.org/W4361264363",
@@ -569,7 +569,7 @@
       "Ludovic Duponchel",
       "Benoît Busser"
     ],
-    "cited_by_count": 131,
+    "cited_by_count": 135,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/acs.analchem.2c04910",
     "id": "https://openalex.org/W4313907584",
@@ -775,11 +775,11 @@
   {
     "authors": [
       "Ute Resch‐Genger",
-      "K. David Wegner",
+      "Karl David Wegner",
       "Ghadir Kalot",
       "Benoît Busser",
       "Jacques Pliquett",
-      "U. Köster",
+      "Ulli Köster",
       "J. C. Koll",
       "Franck Denat",
       "Ewen Bodio",
@@ -806,7 +806,7 @@
       "Aurélien Deniaud",
       "Benoît Busser"
     ],
-    "cited_by_count": 301,
+    "cited_by_count": 302,
     "display_on_site": true,
     "doi": "https://doi.org/10.3390/cancers12123594",
     "id": "https://openalex.org/W3093033192",
@@ -826,7 +826,7 @@
       "Aurélien Deniaud",
       "Benoît Busser"
     ],
-    "cited_by_count": 76,
+    "cited_by_count": 77,
     "display_on_site": true,
     "doi": "https://doi.org/10.3390/cancers12123524",
     "id": "https://openalex.org/W3093805104",
@@ -855,7 +855,7 @@
     "is_retracted": false,
     "publication_date": "2020-09-28",
     "publication_year": 2020,
-    "source": "Archives des maladies professionnelles et de médecine du travail/Archives des maladies professionnelles et de l'environnement",
+    "source": "Archives des Maladies Professionnelles et de l'Environnement",
     "title": "Cold cases : imagerie multi-élémentaire de tissus pour requalifier l’origine professionnelle de pathologies respiratoires",
     "type": "conference-abstract"
   },
@@ -897,9 +897,9 @@
       "Jacques Pliquett",
       "Mans Broekgaarden",
       "Vincent Motto‐Ros",
-      "K. David Wegner",
+      "Karl David Wegner",
       "Ute Resch‐Genger",
-      "U. Köster",
+      "Ulli Köster",
       "Franck Denat",
       "Jean‐Luc Coll",
       "Ewen Bodio",
@@ -948,7 +948,7 @@
       "Jacques Pliquett",
       "Benoît Busser",
       "Xavier Le Guével",
-      "K. David Wegner",
+      "Karl David Wegner",
       "Ute Resch‐Genger",
       "Yoann Rousselin",
       "Jean‐Luc Coll",
@@ -1025,7 +1025,7 @@
   {
     "authors": [
       "Vincent Motto‐Ros",
-      "S. Moncayo",
+      "Samuel Moncayo",
       "C. Fabre",
       "Benoît Busser"
     ],
@@ -1124,7 +1124,7 @@
       "Estelle Porret",
       "Clothilde Comby‐Zerbino",
       "Rodolphe Antoine",
-      "I. Atallah",
+      "Ihab Atallah",
       "Benoît Busser",
       "Jean‐Luc Coll",
       "Christian Adrien Righini",
@@ -1190,7 +1190,7 @@
   },
   {
     "authors": [
-      "R. Gaudiuso",
+      "Rosalba Gaudiuso",
       "Noureddine Melikechi",
       "Zienab A. Abdel‐Salam",
       "Mohamed Abdel Harith",
@@ -1198,7 +1198,7 @@
       "Vincent Motto‐Ros",
       "Benoît Busser"
     ],
-    "cited_by_count": 171,
+    "cited_by_count": 172,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.sab.2018.11.006",
     "id": "https://openalex.org/W2900927048",
@@ -1284,7 +1284,7 @@
     "is_retracted": false,
     "publication_date": "2018-05-01",
     "publication_year": 2018,
-    "source": "Archives des maladies professionnelles et de médecine du travail/Archives des maladies professionnelles et de l'environnement",
+    "source": "Archives des Maladies Professionnelles et de l'Environnement",
     "title": "Sarcoïdoses et fibroses pulmonaires idiopathiques : les analyses minéralogiques par imagerie LIBS et MEB orientent le diagnostic étiologique",
     "type": "conference-abstract"
   },
@@ -1292,7 +1292,7 @@
     "authors": [
       "Benoît Busser",
       "Marine Leprince",
-      "S. Moncayo",
+      "Samuel Moncayo",
       "Frédéric Pelascini",
       "Jean‐Luc Coll",
       "Vincent Bonneterre",
@@ -1371,12 +1371,12 @@
   {
     "authors": [
       "Benoît Busser",
-      "S. Moncayo",
+      "Samuel Moncayo",
       "Jean‐Luc Coll",
       "Lucie Sancey",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 190,
+    "cited_by_count": 191,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.ccr.2017.12.006",
     "id": "https://openalex.org/W2780806931",
@@ -1391,7 +1391,7 @@
   {
     "authors": [
       "Benoît Busser",
-      "S. Moncayo",
+      "Samuel Moncayo",
       "Florian Trichard",
       "Vincent Bonneterre",
       "Nicole Pinel",
@@ -1444,7 +1444,7 @@
   {
     "authors": [
       "Benoît Busser",
-      "S. Moncayo",
+      "Samuel Moncayo",
       "Mickaël Catinon",
       "Lucie Sancey",
       "Françoise Thivolet",
@@ -1497,7 +1497,7 @@
   },
   {
     "authors": [
-      "S. Moncayo",
+      "Samuel Moncayo",
       "Florian Trichard",
       "Benoît Busser",
       "M. Sabatier-Vincent",
@@ -1575,7 +1575,7 @@
   },
   {
     "authors": [
-      "E. Maubec",
+      "Eve Maubec",
       "A. Lévy",
       "Claire Cropet",
       "Julien Mazières",
@@ -1632,7 +1632,7 @@
   },
   {
     "authors": [
-      "E. Maubec",
+      "Eve Maubec",
       "A. Levy",
       "Claire Cropet",
       "Julien Mazières",
@@ -1916,7 +1916,7 @@
       "G. Panczer",
       "Jin Yu"
     ],
-    "cited_by_count": 193,
+    "cited_by_count": 192,
     "display_on_site": true,
     "doi": "https://doi.org/10.1038/srep06065",
     "id": "https://openalex.org/W2034421254",
@@ -2062,7 +2062,7 @@
     "authors": [
       "Julie Charles",
       "Benoît Busser",
-      "Omer Eker",
+      "Omer Faruk Eker",
       "Isabelle Templier",
       "A. Claeys",
       "Guillaume Gras-Combe",
@@ -2132,7 +2132,7 @@
   },
   {
     "authors": [
-      "G. Ferretti",
+      "Gilbert R. Ferretti",
       "Benoît Busser",
       "Florence de Fraipont",
       "Émilie Reymond",

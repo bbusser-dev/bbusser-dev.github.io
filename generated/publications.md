@@ -57,7 +57,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1002/adma.202404605">Engineering Radiocatalytic Nanoliposomes with Hydrophobic Gold Nanoclusters for Radiotherapy Enhancement</a></div>
 <div class="publication-authors">Nazareth Milagros Carigga Gutierrez, Tristan Le Clainche, Anne‐Laure Bulin, Sofia Leo, Malika Kadri, Ahmed Gamal Ali Abdelhamid, Núria Pujol‐Solé, Girgis Obaid, Marc‐André Hograindleur, Vincent Gardette, <strong>Benoît Busser</strong>, et al.</div>
-<div class="publication-meta"><em>Advanced Materials</em> · Article · 38 citations · Open access · <a href="https://doi.org/10.1002/adma.202404605">DOI</a></div>
+<div class="publication-meta"><em>Advanced Materials</em> · Article · 39 citations · Open access · <a href="https://doi.org/10.1002/adma.202404605">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -80,7 +80,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1021/acs.jmedchem.3c02139">Comparison of the In Vitro and In Vivo Behavior of a Series of NIR-II-Emitting Aza-BODIPYs Containing Different Water-Solubilizing Groups and Their Trastuzumab Antibody Conjugates</a></div>
-<div class="publication-authors">Elisa Chazeau, Christol Fabre, Malorie Privat, Amélie Godard, Cindy Racoeur, Ewen Bodio, <strong>Benoît Busser</strong>, K. David Wegner, Lucie Sancey, Catherine Paul, Christine Goze</div>
+<div class="publication-authors">Elisa Chazeau, Christol Fabre, Malorie Privat, Amélie Godard, Cindy Racoeur, Ewen Bodio, <strong>Benoît Busser</strong>, Karl David Wegner, Lucie Sancey, Catherine Paul, Christine Goze</div>
 <div class="publication-meta"><em>Journal of Medicinal Chemistry</em> · Article · 12 citations · Open access · <a href="https://doi.org/10.1021/acs.jmedchem.3c02139">DOI</a></div>
 </div>
 
@@ -94,8 +94,8 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1021/acs.jmedchem.3c00100">NIR-II Aza-BODIPY Dyes Bioconjugated to Monoclonal Antibody Trastuzumab for Selective Imaging of HER2-Positive Ovarian Cancer</a></div>
-<div class="publication-authors">Amélie Godard, Ghadir Kalot, Malorie Privat, Mohamed Bendellaa, <strong>Benoît Busser</strong>, K. David Wegner, Franck Denat, Xavier Le Guével, Jean‐Luc Coll, Catherine Paul, Ewen Bodio, et al.</div>
-<div class="publication-meta"><em>Journal of Medicinal Chemistry</em> · Article · 34 citations · Open access · <a href="https://doi.org/10.1021/acs.jmedchem.3c00100">DOI</a></div>
+<div class="publication-authors">Amélie Godard, Ghadir Kalot, Malorie Privat, Mohamed Bendellaa, <strong>Benoît Busser</strong>, Karl David Wegner, Franck Denat, Xavier Le Guével, Jean‐Luc Coll, Catherine Paul, Ewen Bodio, et al.</div>
+<div class="publication-meta"><em>Journal of Medicinal Chemistry</em> · Article · 35 citations · Open access · <a href="https://doi.org/10.1021/acs.jmedchem.3c00100">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -107,7 +107,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1021/acs.analchem.2c04910">Laser-Induced Breakdown Spectroscopy Imaging for Material and Biomedical Applications: Recent Advances and Future Perspectives</a></div>
 <div class="publication-authors">Vincent Gardette, Vincent Motto‐Ros, César Álvarez-Llamas, Lucie Sancey, Ludovic Duponchel, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Analytical Chemistry</em> · Review · 131 citations · Open access · <a href="https://doi.org/10.1021/acs.analchem.2c04910">DOI</a></div>
+<div class="publication-meta"><em>Analytical Chemistry</em> · Review · 135 citations · Open access · <a href="https://doi.org/10.1021/acs.analchem.2c04910">DOI</a></div>
 </div>
 
 ### 2022
@@ -152,7 +152,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://openalex.org/W3216407065">NIR aza-BODIPY: a new vector for boron neutron capture therapy (BNCT)</a></div>
-<div class="publication-authors">Ute Resch‐Genger, K. David Wegner, Ghadir Kalot, <strong>Benoît Busser</strong>, Jacques Pliquett, U. Köster, J. C. Koll, Franck Denat, Ewen Bodio, Christine Goze, L. Sacey</div>
+<div class="publication-authors">Ute Resch‐Genger, Karl David Wegner, Ghadir Kalot, <strong>Benoît Busser</strong>, Jacques Pliquett, Ulli Köster, J. C. Koll, Franck Denat, Ewen Bodio, Christine Goze, L. Sacey</div>
 <div class="publication-meta">Article · 0 citations · <a href="https://openalex.org/W3216407065">OpenAlex</a></div>
 </div>
 
@@ -161,13 +161,13 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.3390/cancers12123594">The Multifaceted Roles of Copper in Cancer: A Trace Metal Element with Dysregulated Metabolism, but Also a Target or a Bullet for Therapy</a></div>
 <div class="publication-authors">Pierre Lelièvre, Lucie Sancey, Jean‐Luc Coll, Aurélien Deniaud, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Cancers</em> · Review · 301 citations · Open access · <a href="https://doi.org/10.3390/cancers12123594">DOI</a></div>
+<div class="publication-meta"><em>Cancers</em> · Review · 302 citations · Open access · <a href="https://doi.org/10.3390/cancers12123594">DOI</a></div>
 </div>
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.3390/cancers12123524">Iron Dysregulation in Human Cancer: Altered Metabolism, Biomarkers for Diagnosis, Prognosis, Monitoring and Rationale for Therapy</a></div>
 <div class="publication-authors">Pierre Lelièvre, Lucie Sancey, Jean‐Luc Coll, Aurélien Deniaud, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Cancers</em> · Review · 76 citations · Open access · <a href="https://doi.org/10.3390/cancers12123524">DOI</a></div>
+<div class="publication-meta"><em>Cancers</em> · Review · 77 citations · Open access · <a href="https://doi.org/10.3390/cancers12123524">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -178,7 +178,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.3390/cells9091953">Aza-BODIPY: A New Vector for Enhanced Theranostic Boron Neutron Capture Therapy Applications</a></div>
-<div class="publication-authors">Ghadir Kalot, Amélie Godard, <strong>Benoît Busser</strong>, Jacques Pliquett, Mans Broekgaarden, Vincent Motto‐Ros, K. David Wegner, Ute Resch‐Genger, U. Köster, Franck Denat, Jean‐Luc Coll, et al.</div>
+<div class="publication-authors">Ghadir Kalot, Amélie Godard, <strong>Benoît Busser</strong>, Jacques Pliquett, Mans Broekgaarden, Vincent Motto‐Ros, Karl David Wegner, Ute Resch‐Genger, Ulli Köster, Franck Denat, Jean‐Luc Coll, et al.</div>
 <div class="publication-meta"><em>Cells</em> · Article · 58 citations · Open access · <a href="https://doi.org/10.3390/cells9091953">DOI</a></div>
 </div>
 
@@ -190,7 +190,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1021/acs.bioconjchem.0c00175">Water-Soluble Aza-BODIPYs: Biocompatible Organic Dyes for High Contrast In Vivo NIR-II Imaging</a></div>
-<div class="publication-authors">Amélie Godard, Ghadir Kalot, Jacques Pliquett, <strong>Benoît Busser</strong>, Xavier Le Guével, K. David Wegner, Ute Resch‐Genger, Yoann Rousselin, Jean‐Luc Coll, Franck Denat, Ewen Bodio, et al.</div>
+<div class="publication-authors">Amélie Godard, Ghadir Kalot, Jacques Pliquett, <strong>Benoît Busser</strong>, Xavier Le Guével, Karl David Wegner, Ute Resch‐Genger, Yoann Rousselin, Jean‐Luc Coll, Franck Denat, Ewen Bodio, et al.</div>
 <div class="publication-meta"><em>Bioconjugate Chemistry</em> · Article · 100 citations · <a href="https://doi.org/10.1021/acs.bioconjchem.0c00175">DOI</a></div>
 </div>
 
@@ -208,7 +208,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/b978-0-12-818829-3.00014-9">LIBS imaging applications</a></div>
-<div class="publication-authors">Vincent Motto‐Ros, S. Moncayo, C. Fabre, <strong>Benoît Busser</strong></div>
+<div class="publication-authors">Vincent Motto‐Ros, Samuel Moncayo, C. Fabre, <strong>Benoît Busser</strong></div>
 <div class="publication-meta"><em>Elsevier eBooks</em> · Book Chapter · 24 citations · <a href="https://doi.org/10.1016/b978-0-12-818829-3.00014-9">DOI</a></div>
 </div>
 
@@ -228,7 +228,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.nano.2019.04.014">Gold nanoclusters as a contrast agent for image-guided surgery of head and neck tumors</a></div>
-<div class="publication-authors">Cindy Colombé, Xavier Le Guével, Ángela Martín‐Serrano Ortiz, Maxime Henry, Estelle Porret, Clothilde Comby‐Zerbino, Rodolphe Antoine, I. Atallah, <strong>Benoît Busser</strong>, Jean‐Luc Coll, Christian Adrien Righini, Lucie Sancey</div>
+<div class="publication-authors">Cindy Colombé, Xavier Le Guével, Ángela Martín‐Serrano Ortiz, Maxime Henry, Estelle Porret, Clothilde Comby‐Zerbino, Rodolphe Antoine, Ihab Atallah, <strong>Benoît Busser</strong>, Jean‐Luc Coll, Christian Adrien Righini, Lucie Sancey</div>
 <div class="publication-meta"><em>Nanomedicine Nanotechnology Biology and Medicine</em> · Article · 40 citations · Open access · <a href="https://doi.org/10.1016/j.nano.2019.04.014">DOI</a></div>
 </div>
 
@@ -242,8 +242,8 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.sab.2018.11.006">Laser-induced breakdown spectroscopy for human and animal health: A review</a></div>
-<div class="publication-authors">R. Gaudiuso, Noureddine Melikechi, Zienab A. Abdel‐Salam, Mohamed Abdel Harith, Vincenzo Palleschi, Vincent Motto‐Ros, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Spectrochimica Acta Part B Atomic Spectroscopy</em> · Review · 171 citations · <a href="https://doi.org/10.1016/j.sab.2018.11.006">DOI</a></div>
+<div class="publication-authors">Rosalba Gaudiuso, Noureddine Melikechi, Zienab A. Abdel‐Salam, Mohamed Abdel Harith, Vincenzo Palleschi, Vincent Motto‐Ros, <strong>Benoît Busser</strong></div>
+<div class="publication-meta"><em>Spectrochimica Acta Part B Atomic Spectroscopy</em> · Review · 172 citations · <a href="https://doi.org/10.1016/j.sab.2018.11.006">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -274,13 +274,13 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.ccr.2017.12.006">Elemental imaging using laser-induced breakdown spectroscopy: A new and promising approach for biological and medical applications</a></div>
-<div class="publication-authors"><strong>Benoît Busser</strong>, S. Moncayo, Jean‐Luc Coll, Lucie Sancey, Vincent Motto‐Ros</div>
-<div class="publication-meta"><em>Coordination Chemistry Reviews</em> · Review · 190 citations · <a href="https://doi.org/10.1016/j.ccr.2017.12.006">DOI</a></div>
+<div class="publication-authors"><strong>Benoît Busser</strong>, Samuel Moncayo, Jean‐Luc Coll, Lucie Sancey, Vincent Motto‐Ros</div>
+<div class="publication-meta"><em>Coordination Chemistry Reviews</em> · Review · 191 citations · <a href="https://doi.org/10.1016/j.ccr.2017.12.006">DOI</a></div>
 </div>
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1038/modpathol.2017.152">Characterization of foreign materials in paraffin-embedded pathological specimens using in situ multi-elemental imaging with laser spectroscopy</a></div>
-<div class="publication-authors"><strong>Benoît Busser</strong>, S. Moncayo, Florian Trichard, Vincent Bonneterre, Nicole Pinel, Frédéric Pelascini, Philippe Dugourd, Jean‐Luc Coll, Michel D&#x27;Incan, Julie Charles, Vincent Motto‐Ros, Lucie Sancey</div>
+<div class="publication-authors"><strong>Benoît Busser</strong>, Samuel Moncayo, Florian Trichard, Vincent Bonneterre, Nicole Pinel, Frédéric Pelascini, Philippe Dugourd, Jean‐Luc Coll, Michel D&#x27;Incan, Julie Charles, Vincent Motto‐Ros, Lucie Sancey</div>
 <div class="publication-meta"><em>Modern Pathology</em> · Article · 51 citations · Open access · <a href="https://doi.org/10.1038/modpathol.2017.152">DOI</a></div>
 </div>
 
@@ -298,7 +298,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.sab.2017.04.013">Multi-elemental imaging of paraffin-embedded human samples by laser-induced breakdown spectroscopy</a></div>
-<div class="publication-authors">S. Moncayo, Florian Trichard, <strong>Benoît Busser</strong>, M. Sabatier-Vincent, Frédéric Pelascini, Nicole Pinel, Isabelle Templier, Julie Charles, Lucie Sancey, Vincent Motto‐Ros</div>
+<div class="publication-authors">Samuel Moncayo, Florian Trichard, <strong>Benoît Busser</strong>, M. Sabatier-Vincent, Frédéric Pelascini, Nicole Pinel, Isabelle Templier, Julie Charles, Lucie Sancey, Vincent Motto‐Ros</div>
 <div class="publication-meta"><em>Spectrochimica Acta Part B Atomic Spectroscopy</em> · Article · 81 citations · <a href="https://doi.org/10.1016/j.sab.2017.04.013">DOI</a></div>
 </div>
 
@@ -335,7 +335,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1038/srep06065">Laser spectrometry for multi-elemental imaging of biological tissues</a></div>
 <div class="publication-authors">Lucie Sancey, Vincent Motto‐Ros, <strong>Benoît Busser</strong>, Shady Kotb, Jean‐Michel Benoit, Agnès Piednoir, François Lux, Olivier Tillement, G. Panczer, Jin Yu</div>
-<div class="publication-meta"><em>Scientific Reports</em> · Article · 193 citations · Open access · <a href="https://doi.org/10.1038/srep06065">DOI</a></div>
+<div class="publication-meta"><em>Scientific Reports</em> · Article · 192 citations · Open access · <a href="https://doi.org/10.1038/srep06065">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -372,7 +372,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.lungcan.2013.07.010">Adequacy of CT-guided biopsies with histomolecular subtyping of pulmonary adenocarcinomas: Influence of ATS/ERS/IASLC guidelines</a></div>
-<div class="publication-authors">G. Ferretti, <strong>Benoît Busser</strong>, Florence de Fraipont, Émilie Reymond, Anne Mc Leer, L Mescam-Mancini, Denis Moro‐Sibilot, Elisabeth M. Brambilla, Sylvie Lantuéjoul</div>
+<div class="publication-authors">Gilbert R. Ferretti, <strong>Benoît Busser</strong>, Florence de Fraipont, Émilie Reymond, Anne Mc Leer, L Mescam-Mancini, Denis Moro‐Sibilot, Elisabeth M. Brambilla, Sylvie Lantuéjoul</div>
 <div class="publication-meta"><em>Lung Cancer</em> · Article · 52 citations · <a href="https://doi.org/10.1016/j.lungcan.2013.07.010">DOI</a></div>
 </div>
 
@@ -477,7 +477,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.admp.2020.03.458">Cold cases : imagerie multi-élémentaire de tissus pour requalifier l’origine professionnelle de pathologies respiratoires</a></div>
 <div class="publication-authors"><strong>Benoît Busser</strong>, Vincent Bonneterre, Sébastien Quétant, Marine Leprince, Lucie Sancey, Vincent Motto‐Ros</div>
-<div class="publication-meta"><em>Archives des maladies professionnelles et de médecine du travail/Archives des maladies professionnelles et de l&#x27;environnement</em> · Conference Abstract · 0 citations · <a href="https://doi.org/10.1016/j.admp.2020.03.458">DOI</a></div>
+<div class="publication-meta"><em>Archives des Maladies Professionnelles et de l&#x27;Environnement</em> · Conference Abstract · 0 citations · <a href="https://doi.org/10.1016/j.admp.2020.03.458">DOI</a></div>
 </div>
 
 ### 2018
@@ -485,14 +485,14 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.admp.2018.03.475">Sarcoïdoses et fibroses pulmonaires idiopathiques : les analyses minéralogiques par imagerie LIBS et MEB orientent le diagnostic étiologique</a></div>
 <div class="publication-authors"><strong>Benoît Busser</strong>, Mickaël Catinon, Marine Leprince, Frédéric Pelascini, Jean‐Luc Coll, Lucie Sancey, Vincent Motto‐Ros, Michel Vincent, Vincent Bonneterre</div>
-<div class="publication-meta"><em>Archives des maladies professionnelles et de médecine du travail/Archives des maladies professionnelles et de l&#x27;environnement</em> · Conference Abstract · 1 citation · <a href="https://doi.org/10.1016/j.admp.2018.03.475">DOI</a></div>
+<div class="publication-meta"><em>Archives des Maladies Professionnelles et de l&#x27;Environnement</em> · Conference Abstract · 1 citation · <a href="https://doi.org/10.1016/j.admp.2018.03.475">DOI</a></div>
 </div>
 
 ### 2017
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1183/1393003.congress-2017.pa2643">Laser spectroscopy for in situ elemental imaging of lung tissue: a promising technology</a></div>
-<div class="publication-authors"><strong>Benoît Busser</strong>, S. Moncayo, Mickaël Catinon, Lucie Sancey, Françoise Thivolet, Jean‐François Bernaudin, Marianne Kambouchner, Vincent Bonneterre, Michel Vincent, Vincent Motto‐Ros</div>
+<div class="publication-authors"><strong>Benoît Busser</strong>, Samuel Moncayo, Mickaël Catinon, Lucie Sancey, Françoise Thivolet, Jean‐François Bernaudin, Marianne Kambouchner, Vincent Bonneterre, Michel Vincent, Vincent Motto‐Ros</div>
 <div class="publication-meta"><em>European Respiratory Journal</em> · Conference Abstract · 0 citations · <a href="https://doi.org/10.1183/1393003.congress-2017.pa2643">DOI</a></div>
 </div>
 
@@ -506,13 +506,13 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.annder.2016.09.635">Carcinomes épidermoïdes cutanés induits par le vémurafénib chez les patients atteints de tumeurs non mélanocytaires</a></div>
-<div class="publication-authors">E. Maubec, A. Lévy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, D. Legoupil, F. Truchetet, et al.</div>
+<div class="publication-authors">Eve Maubec, A. Lévy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, D. Legoupil, F. Truchetet, et al.</div>
 <div class="publication-meta"><em>Annales de Dermatologie et de Vénéréologie</em> · Conference Abstract · 0 citations · <a href="https://doi.org/10.1016/j.annder.2016.09.635">DOI</a></div>
 </div>
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1093/annonc/mdw379.38">Lower risk of cutaneous squamous cell carcinomas induced by vemurafenib in non melanoma patients</a></div>
-<div class="publication-authors">E. Maubec, A. Levy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, D. Legoupil, F. Truchetet, et al.</div>
+<div class="publication-authors">Eve Maubec, A. Levy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, D. Legoupil, F. Truchetet, et al.</div>
 <div class="publication-meta"><em>Annals of Oncology</em> · Conference Abstract · 0 citations · Open access · <a href="https://doi.org/10.1093/annonc/mdw379.38">DOI</a></div>
 </div>
 
@@ -560,7 +560,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.annder.2013.09.290">Mélanomes métastatiques d’évolution explosive sous la forme de miliaires cérébrales après échappement au vemurafenib</a></div>
-<div class="publication-authors">Julie Charles, <strong>Benoît Busser</strong>, Omer Eker, Isabelle Templier, A. Claeys, Guillaume Gras-Combe, Jean‐Claude Béani, Camille Verry, M.‐T. Leccia</div>
+<div class="publication-authors">Julie Charles, <strong>Benoît Busser</strong>, Omer Faruk Eker, Isabelle Templier, A. Claeys, Guillaume Gras-Combe, Jean‐Claude Béani, Camille Verry, M.‐T. Leccia</div>
 <div class="publication-meta"><em>Annales de Dermatologie et de Vénéréologie</em> · Conference Abstract · 0 citations · <a href="https://doi.org/10.1016/j.annder.2013.09.290">DOI</a></div>
 </div>
 
