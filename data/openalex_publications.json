@@ -554,7 +554,7 @@
     "id": "https://openalex.org/W4321375126",
     "is_open_access": false,
     "is_retracted": false,
-    "publication_date": "2023-02-01",
+    "publication_date": "2023-02-20",
     "publication_year": 2023,
     "source": "WORLD SCIENTIFIC eBooks",
     "title": "Laser Induced Breakdown Imaging of Biomedical Samples: A Short Review and Perspectives",
@@ -569,7 +569,7 @@
       "Ludovic Duponchel",
       "Benoît Busser"
     ],
-    "cited_by_count": 135,
+    "cited_by_count": 136,
     "display_on_site": true,
     "doi": "https://doi.org/10.1021/acs.analchem.2c04910",
     "id": "https://openalex.org/W4313907584",
@@ -980,7 +980,7 @@
       "Benoît Busser",
       "Frédéric Pelascini"
     ],
-    "cited_by_count": 34,
+    "cited_by_count": 35,
     "display_on_site": true,
     "doi": null,
     "id": "https://openalex.org/W4285035338",
@@ -1026,7 +1026,7 @@
     "authors": [
       "Vincent Motto‐Ros",
       "Samuel Moncayo",
-      "C. Fabre",
+      "Cécile Fabre",
       "Benoît Busser"
     ],
     "cited_by_count": 24,
@@ -1138,7 +1138,7 @@
     "is_retracted": false,
     "publication_date": "2019-05-17",
     "publication_year": 2019,
-    "source": "Nanomedicine Nanotechnology Biology and Medicine",
+    "source": "Nanomedicine: Nanotechnology, Biology and Medicine",
     "title": "Gold nanoclusters as a contrast agent for image-guided surgery of head and neck tumors",
     "type": "article"
   },
@@ -1206,7 +1206,7 @@
     "is_retracted": false,
     "publication_date": "2018-11-24",
     "publication_year": 2018,
-    "source": "Spectrochimica Acta Part B Atomic Spectroscopy",
+    "source": "Spectrochimica Acta Part B: Atomic Spectroscopy",
     "title": "Laser-induced breakdown spectroscopy for human and animal health: A review",
     "type": "review"
   },
@@ -1305,7 +1305,7 @@
     "id": "https://openalex.org/W2802639859",
     "is_open_access": true,
     "is_retracted": false,
-    "publication_date": "2018-04-01",
+    "publication_date": "2018-04-24",
     "publication_year": 2018,
     "source": "Occupational and Environmental Medicine",
     "title": "Tracking aetiology and exposure for idiopathic lung diseases: recent advances from in situ multi-elemental imaging with laser spectrometry",
@@ -1376,7 +1376,7 @@
       "Lucie Sancey",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 191,
+    "cited_by_count": 193,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.ccr.2017.12.006",
     "id": "https://openalex.org/W2780806931",
@@ -1508,7 +1508,7 @@
       "Lucie Sancey",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 81,
+    "cited_by_count": 82,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.sab.2017.04.013",
     "id": "https://openalex.org/W2609647852",
@@ -1516,7 +1516,7 @@
     "is_retracted": false,
     "publication_date": "2017-04-29",
     "publication_year": 2017,
-    "source": "Spectrochimica Acta Part B Atomic Spectroscopy",
+    "source": "Spectrochimica Acta Part B: Atomic Spectroscopy",
     "title": "Multi-elemental imaging of paraffin-embedded human samples by laser-induced breakdown spectroscopy",
     "type": "article"
   },
@@ -1576,7 +1576,7 @@
   {
     "authors": [
       "Eve Maubec",
-      "A. Lévy",
+      "Annie Levy",
       "Claire Cropet",
       "Julien Mazières",
       "Xavier Troussard",
@@ -1584,7 +1584,7 @@
       "David Malka",
       "Monica Dinulescu",
       "Florence Granel‐Brocard",
-      "D. Legoupil",
+      "Délphine Legoupil",
       "F. Truchetet",
       "Stéphane Dalle",
       "M.‐T. Leccia",
@@ -1641,7 +1641,7 @@
       "David Malka",
       "Monica Dinulescu",
       "Florence Granel‐Brocard",
-      "D. Legoupil",
+      "Délphine Legoupil",
       "F. Truchetet",
       "Stéphane Dalle",
       "M.‐T. Leccia",
@@ -1680,7 +1680,7 @@
       "Lucie Sancey",
       "Vincent Motto‐Ros"
     ],
-    "cited_by_count": 136,
+    "cited_by_count": 138,
     "display_on_site": true,
     "doi": "https://doi.org/10.1038/srep29936",
     "id": "https://openalex.org/W2486101480",
@@ -2204,7 +2204,7 @@
       "Jean‐Luc Coll",
       "Amandine Hurbin"
     ],
-    "cited_by_count": 291,
+    "cited_by_count": 293,
     "display_on_site": true,
     "doi": "https://doi.org/10.1016/j.bbcan.2011.05.003",
     "id": "https://openalex.org/W2027678100",

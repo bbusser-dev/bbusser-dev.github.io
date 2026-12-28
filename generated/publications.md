@@ -107,7 +107,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1021/acs.analchem.2c04910">Laser-Induced Breakdown Spectroscopy Imaging for Material and Biomedical Applications: Recent Advances and Future Perspectives</a></div>
 <div class="publication-authors">Vincent Gardette, Vincent Motto‐Ros, César Álvarez-Llamas, Lucie Sancey, Ludovic Duponchel, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Analytical Chemistry</em> · Review · 135 citations · Open access · <a href="https://doi.org/10.1021/acs.analchem.2c04910">DOI</a></div>
+<div class="publication-meta"><em>Analytical Chemistry</em> · Review · 136 citations · Open access · <a href="https://doi.org/10.1021/acs.analchem.2c04910">DOI</a></div>
 </div>
 
 ### 2022
@@ -197,7 +197,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://openalex.org/W4285035338">LIBS-Based Imaging: Recent Advances and Future Directions</a></div>
 <div class="publication-authors">Vincent Motto‐Ros, Vincent Gardette, Lucie Sancey, Marine Leprince, Dominique Genty, Stéphane Roux, <strong>Benoît Busser</strong>, Frédéric Pelascini</div>
-<div class="publication-meta"><em>HAL</em> · Article · 34 citations · Open access · <a href="https://openalex.org/W4285035338">OpenAlex</a></div>
+<div class="publication-meta"><em>HAL</em> · Article · 35 citations · Open access · <a href="https://openalex.org/W4285035338">OpenAlex</a></div>
 </div>
 
 <div class="publication-item">
@@ -208,7 +208,7 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/b978-0-12-818829-3.00014-9">LIBS imaging applications</a></div>
-<div class="publication-authors">Vincent Motto‐Ros, Samuel Moncayo, C. Fabre, <strong>Benoît Busser</strong></div>
+<div class="publication-authors">Vincent Motto‐Ros, Samuel Moncayo, Cécile Fabre, <strong>Benoît Busser</strong></div>
 <div class="publication-meta"><em>Elsevier eBooks</em> · Book Chapter · 24 citations · <a href="https://doi.org/10.1016/b978-0-12-818829-3.00014-9">DOI</a></div>
 </div>
 
@@ -229,7 +229,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.nano.2019.04.014">Gold nanoclusters as a contrast agent for image-guided surgery of head and neck tumors</a></div>
 <div class="publication-authors">Cindy Colombé, Xavier Le Guével, Ángela Martín‐Serrano Ortiz, Maxime Henry, Estelle Porret, Clothilde Comby‐Zerbino, Rodolphe Antoine, Ihab Atallah, <strong>Benoît Busser</strong>, Jean‐Luc Coll, Christian Adrien Righini, Lucie Sancey</div>
-<div class="publication-meta"><em>Nanomedicine Nanotechnology Biology and Medicine</em> · Article · 40 citations · Open access · <a href="https://doi.org/10.1016/j.nano.2019.04.014">DOI</a></div>
+<div class="publication-meta"><em>Nanomedicine: Nanotechnology, Biology and Medicine</em> · Article · 40 citations · Open access · <a href="https://doi.org/10.1016/j.nano.2019.04.014">DOI</a></div>
 </div>
 
 ### 2018
@@ -243,7 +243,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.sab.2018.11.006">Laser-induced breakdown spectroscopy for human and animal health: A review</a></div>
 <div class="publication-authors">Rosalba Gaudiuso, Noureddine Melikechi, Zienab A. Abdel‐Salam, Mohamed Abdel Harith, Vincenzo Palleschi, Vincent Motto‐Ros, <strong>Benoît Busser</strong></div>
-<div class="publication-meta"><em>Spectrochimica Acta Part B Atomic Spectroscopy</em> · Review · 172 citations · <a href="https://doi.org/10.1016/j.sab.2018.11.006">DOI</a></div>
+<div class="publication-meta"><em>Spectrochimica Acta Part B: Atomic Spectroscopy</em> · Review · 172 citations · <a href="https://doi.org/10.1016/j.sab.2018.11.006">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -275,7 +275,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.ccr.2017.12.006">Elemental imaging using laser-induced breakdown spectroscopy: A new and promising approach for biological and medical applications</a></div>
 <div class="publication-authors"><strong>Benoît Busser</strong>, Samuel Moncayo, Jean‐Luc Coll, Lucie Sancey, Vincent Motto‐Ros</div>
-<div class="publication-meta"><em>Coordination Chemistry Reviews</em> · Review · 191 citations · <a href="https://doi.org/10.1016/j.ccr.2017.12.006">DOI</a></div>
+<div class="publication-meta"><em>Coordination Chemistry Reviews</em> · Review · 193 citations · <a href="https://doi.org/10.1016/j.ccr.2017.12.006">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -299,7 +299,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.sab.2017.04.013">Multi-elemental imaging of paraffin-embedded human samples by laser-induced breakdown spectroscopy</a></div>
 <div class="publication-authors">Samuel Moncayo, Florian Trichard, <strong>Benoît Busser</strong>, M. Sabatier-Vincent, Frédéric Pelascini, Nicole Pinel, Isabelle Templier, Julie Charles, Lucie Sancey, Vincent Motto‐Ros</div>
-<div class="publication-meta"><em>Spectrochimica Acta Part B Atomic Spectroscopy</em> · Article · 81 citations · <a href="https://doi.org/10.1016/j.sab.2017.04.013">DOI</a></div>
+<div class="publication-meta"><em>Spectrochimica Acta Part B: Atomic Spectroscopy</em> · Article · 82 citations · <a href="https://doi.org/10.1016/j.sab.2017.04.013">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -313,7 +313,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1038/srep29936">3D Imaging of Nanoparticle Distribution in Biological Tissue by Laser-Induced Breakdown Spectroscopy</a></div>
 <div class="publication-authors">Yilbert Gimènez, <strong>Benoît Busser</strong>, Florian Trichard, Alexander Jan Kulesza, Jean-Michel Laurent, V. Zaun, François Lux, Jean‐Michel Benoit, G. Panczer, Philippe Dugourd, Olivier Tillement, et al.</div>
-<div class="publication-meta"><em>Scientific Reports</em> · Article · 136 citations · Open access · <a href="https://doi.org/10.1038/srep29936">DOI</a></div>
+<div class="publication-meta"><em>Scientific Reports</em> · Article · 138 citations · Open access · <a href="https://doi.org/10.1038/srep29936">DOI</a></div>
 </div>
 
 ### 2015
@@ -393,7 +393,7 @@
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.bbcan.2011.05.003">The multiple roles of amphiregulin in human cancer</a></div>
 <div class="publication-authors"><strong>Benoît Busser</strong>, Lucie Sancey, Elisabeth M. Brambilla, Jean‐Luc Coll, Amandine Hurbin</div>
-<div class="publication-meta"><em>Biochimica et Biophysica Acta (BBA) - Reviews on Cancer</em> · Review · 291 citations · <a href="https://doi.org/10.1016/j.bbcan.2011.05.003">DOI</a></div>
+<div class="publication-meta"><em>Biochimica et Biophysica Acta (BBA) - Reviews on Cancer</em> · Review · 293 citations · <a href="https://doi.org/10.1016/j.bbcan.2011.05.003">DOI</a></div>
 </div>
 
 <div class="publication-item">
@@ -506,13 +506,13 @@
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1016/j.annder.2016.09.635">Carcinomes épidermoïdes cutanés induits par le vémurafénib chez les patients atteints de tumeurs non mélanocytaires</a></div>
-<div class="publication-authors">Eve Maubec, A. Lévy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, D. Legoupil, F. Truchetet, et al.</div>
+<div class="publication-authors">Eve Maubec, Annie Levy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, Délphine Legoupil, F. Truchetet, et al.</div>
 <div class="publication-meta"><em>Annales de Dermatologie et de Vénéréologie</em> · Conference Abstract · 0 citations · <a href="https://doi.org/10.1016/j.annder.2016.09.635">DOI</a></div>
 </div>
 
 <div class="publication-item">
 <div class="publication-title"><a href="https://doi.org/10.1093/annonc/mdw379.38">Lower risk of cutaneous squamous cell carcinomas induced by vemurafenib in non melanoma patients</a></div>
-<div class="publication-authors">Eve Maubec, A. Levy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, D. Legoupil, F. Truchetet, et al.</div>
+<div class="publication-authors">Eve Maubec, A. Levy, Claire Cropet, Julien Mazières, Xavier Troussard, Sophie Leboulleux, David Malka, Monica Dinulescu, Florence Granel‐Brocard, Délphine Legoupil, F. Truchetet, et al.</div>
 <div class="publication-meta"><em>Annals of Oncology</em> · Conference Abstract · 0 citations · Open access · <a href="https://doi.org/10.1093/annonc/mdw379.38">DOI</a></div>
 </div>
 
